@@ -1,0 +1,7 @@
+<viewsettings>
+    <!-- The scheme name can be whatever you prefer (e.g., "real world", "standard") -->
+    <scheme name="standard">
+        <!-- Toggles vehicle IDs on, sets font size, and sets font color -->
+        <vehicles vehicleName_show="1" vehicleName_size="165.00" vehicleName_color="red" />
+    </scheme>
+</viewsettings>
