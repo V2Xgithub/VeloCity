@@ -1,4 +1,28 @@
 # VeloCity
+
+<table>
+  <tr>
+    <td align="center">
+      <img src="gifs/tokyo.gif" alt="Tokyo Simulation" width="100%"/><br>
+      <b>Tokyo</b>
+    </td>
+    <td align="center">
+      <img src="gifs/manhattan.gif" alt="Manhattan Simulation" width="100%"/><br>
+      <b>Manhattan</b>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="gifs/rome.gif" alt="Rome Simulation" width="100%"/><br>
+      <b>Rome</b>
+    </td>
+    <td align="center">
+      <img src="gifs/bologna.gif" alt="Bologna Simulation" width="100%"/><br>
+      <b>Bologna</b>
+    </td>
+  </tr>
+</table>
+
 ## _Decentralized Multi-Agent Urban Traffic Management via Spatio-Temporal Mobility Profile Planning_
 
 ## Abstract
